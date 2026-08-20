@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Node/bun
+node_modules/
+*.log
+
+# Output artifacts
+youtube-transcript/
+yt-subs-*.vtt
+outputs/
